@@ -1,0 +1,18 @@
+#Printing my first message in R!
+print("Hello R")
+
+#Creating and printing a variable
+x <- 2026
+print (x)
+
+#Creating and printing a statement
+statement <- "today is my first time coding in R"
+print(statement)
+
+#Printing a number
+number <- 11
+print (number)
+
+#Assigning my name
+name <- Tiana
+print(name)
